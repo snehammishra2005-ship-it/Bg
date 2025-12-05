@@ -1,0 +1,48 @@
+/* full-screen background */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.bg {
+  height: 100vh;
+  background-image: url("Photo_MR.jpg"); /* your background image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* upload box at top center */
+.upload-box {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: #fff;
+}
+
+/* center wrapper for the uploaded image */
+.image-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 69vh;
+  max-width: 80vw;
+  max-height: 28vh;
+}
+
+/* uploaded image centered and scaled */
+#preview {
+  display: none;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
